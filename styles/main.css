@@ -1,0 +1,76 @@
+:root {
+    --green: #D8FFD1;
+    --white: #FFFFFF;
+    --black: #000000;
+}
+
+body {
+    background: var(--bg);
+    color: var(--fontColor);
+    font-family: monospace;
+}
+
+.light-theme {
+    --bg: var(--green);
+    --fontColor: var(--black);
+}
+
+header {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid var(--fontColor);
+}
+
+nav {
+    padding: 10px;
+    border: 1px solid var(--fontColor);
+}
+
+main {
+    padding: 10px;
+    border: 1px solid var(--fontColor);
+}
+
+aside {
+    padding: 10px;
+    border: 1px solid var(--fontColor);
+}
+
+footer {
+    margin-top: 700px;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid var(--fontColor);
+}
+
+main {
+    width: 70%;
+    float: left;
+}
+
+aside {
+    width: 25%;
+    float: right;
+}
+
+ul {
+    font-family: helvetica;
+}
+
+li {
+    list-style: circle;
+}
+
+.list {
+    list-style: square;
+}
+
+img {
+    width: 250px;
+    height: auto;
+}
+
+video {
+    width: 720px;
+    height: auto;
+}
